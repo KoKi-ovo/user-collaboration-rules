@@ -1,0 +1,11 @@
+examples:
+  - id: default
+    title:
+      zh: 通用使用指南
+      en: General Usage Guide
+    description:
+      zh: 适用于所有技能的通用使用模板
+      en: Universal usage template for all skills
+    prompt:
+      zh: 请描述你想完成的任务和期望结果。也可以附上相关文件，并说明输出格式或其他要求
+      en: Describe the task you want to complete and your expected outcome. You can also attach relevant files and specify the output format or any other requirements.
